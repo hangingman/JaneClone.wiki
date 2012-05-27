@@ -9,5 +9,6 @@ wxWidgetsというライブラリを使うことでそれぞれのプラット�
 開発中
 
 ## スクリーンショット
-・Windows
+
+### Windowsでの見た目
 ![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120527/20120527232748.jpg?1338128887)
