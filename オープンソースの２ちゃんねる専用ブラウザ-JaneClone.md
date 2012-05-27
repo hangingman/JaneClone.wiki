@@ -9,5 +9,5 @@ wxWidgetsというライブラリを使うことでそれぞれのプラット�
 開発中
 
 ## スクリーンショット
-・Windows7 での見た目
-![Windows7での見た目](https://github.com/Hiroyuki-Nagata/JaneClone/blob/master/wiki/janeclone.jpg)
+・Windows
+[![Image](janeclone.jpg)](https://github.com/Hiroyuki-Nagata/JaneClone/blob/master/wiki/ "Windows7での見た目")
