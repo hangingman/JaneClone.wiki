@@ -10,4 +10,4 @@ wxWidgetsというライブラリを使うことでそれぞれのプラット�
 
 ## スクリーンショット
 ・Windows
-[![Image](janeclone.jpg)](https://github.com/Hiroyuki-Nagata/JaneClone/blob/master/wiki/janeclone.jpg "Windows7での見た目")
+![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120527/20120527232748.jpg?1338128887)
