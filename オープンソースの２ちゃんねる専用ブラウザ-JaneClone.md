@@ -6,10 +6,11 @@ JaneのCloneという名前ですが実際は中身は全く別物です。（�
 ## 仕様
 * 使用言語：C++　
 * 必須ライブラリ：wxWidgets >= 2.8, libxml, metakit
-* 機能(**予定**)：
-* 板一覧取得・更新
-* 板・スレッドをタブで表示
-* スレッド閲覧
+* 機能：
+* 板一覧取得・更新 ‥・　実装済み
+* 板・スレッドをタブで表示　‥・　実装済み
+* スレッド閲覧　‥・　実装済み
+* JaneStyleにあるメニュー部分のすべてのコマンド
 * NGID・NGワード設定・P2P通信によるNGID、NGスレッド共有
 
 ## 状態
@@ -21,7 +22,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。（�
 ![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626232603.jpg?1340720789)
 
 ### Linux(GTK2)での見た目（ここではFedora15を使用している）
-![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120530/20120530215705.png?1338382645)
+![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626234635.png?1340722006)
 
 ### Linux(GTK2)での見た目（ここではDebian6.0.4を使用している）
 ![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120528/20120528011550.png?1338135400)
