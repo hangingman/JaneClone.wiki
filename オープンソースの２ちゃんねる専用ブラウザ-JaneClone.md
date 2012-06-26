@@ -18,7 +18,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。（�
 ## スクリーンショット
 
 ### Windowsでの見た目
-![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120531/20120531010613.jpg?1338393990)
+![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626232603.jpg?1340720789)
 
 ### Linux(GTK2)での見た目（ここではFedora15を使用している）
 ![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120530/20120530215705.png?1338382645)
