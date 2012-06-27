@@ -26,3 +26,6 @@ JaneのCloneという名前ですが実際は中身は全く別物です。（�
 
 ### Linux(GTK2)での見た目（ここではDebian6.0.4を使用している）
 ![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120528/20120528011550.png?1338135400)
+
+### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
+![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120627/20120627195740.png?1340794690)
