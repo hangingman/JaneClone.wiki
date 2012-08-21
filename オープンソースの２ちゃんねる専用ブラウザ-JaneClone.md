@@ -8,7 +8,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。（�
 * 必須ライブラリ：wxWidgets >= 2.8, libxml, metakit
 * 動作環境：Windows, Linux, BSD, Macを予定
 
-## 提供機能
+## 機能
 【実装済み機能】
 * 板一覧取得・更新
 * 板・スレッドをタブで表示
