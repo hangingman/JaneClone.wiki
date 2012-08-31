@@ -15,6 +15,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。（�
 * スレッド閲覧
 * 文字コード変換(Shift_JISからUTF-8)
 * 終了時にアプリの出現位置・レイアウト記憶
+* レスアンカーにカーソルを合わせると対象のレスをポップアップ表示  
   
 【実装予定・検討機能】
 * JaneStyleにあるメニュー部分のすべてのコマンド
@@ -34,8 +35,8 @@ JaneのCloneという名前ですが実際は中身は全く別物です。（�
 ### Linux(GTK2)での見た目（ここではFedora15を使用している）
 ![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626234635.png?1340722006)
 
-### Linux(GTK2)での見た目（ここではDebian6.0.4を使用している）
-![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120528/20120528011550.png?1338135400)
+### Linux(GTK2)での見た目（ここではDebian Xfce4.6を使用している）
+![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120901/20120901005858.png?1346428764)
 
 ### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
 ![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120627/20120627195740.png?1340794690)
