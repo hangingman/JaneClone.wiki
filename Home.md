@@ -1,2 +1,58 @@
-## JaneCloneのwikiのページへようこそ！
-[JaneCloneのwiki](https://github.com/Hiroyuki-Nagata/JaneClone/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%AE%EF%BC%92%E3%81%A1%E3%82%83%E3%82%93%E3%81%AD%E3%82%8B%E5%B0%82%E7%94%A8%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6-JaneClone)
+## JaneCloneのwikiのページへようこそ！  
+
+## 概要
+JaneCloneはオープンソースの２ちゃんねる専用ブラウザです。
+wxWidgetsというライブラリを使うことでそれぞれのプラットフォーム固有のユーザーインターフェースを維持しながらWindows,Linux,Macで全く同じ動作をするアプリケーションの開発を実現しています。
+JaneのCloneという名前ですが実際は中身は全く別物です。（「Clone」というのはJaneの機能をまるごと複製するという試み、そして"C"++で記述されているという意図から来ています。）ちなみにJane系の2ch専用ブラウザはDelphiという言語で書かれており、Windows以外での使用は出来ません。
+
+## 仕様
+* 使用言語：C++　
+* 依存するライブラリ：wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff 等  
+(※ 依存するライブラリはそれなりに多いですが、autotoolsを使用し簡単にビルドできるよう管理しています)  
+* 動作環境：Windows, Linux, BSD, Macを予定
+
+## 機能
+【実装済み機能】
+* 板一覧取得・更新
+* 板・スレッドをタブで表示
+* スレッド閲覧
+* 文字コード変換(Shift_JISからUTF-8)
+* 終了時にアプリの出現位置・レイアウト記憶
+* レスアンカーにカーソルを合わせると対象のレスをポップアップ表示  
+* スレッド一覧リストを昇順・降順ソート  
+* 各画面でのフォントの指定  
+* 書き込み処理  
+  
+【実装予定・検討機能】
+* JaneStyleにあるメニュー部分のすべてのコマンド
+* NGID・NGワード設定・P2P通信によるNGID、NGスレッド共有
+* o2onを使ったdatファイルのP2P共有
+  
+## 状態
+# ***開発中***  
+・現在ようやくGUIのガワがほぼ完成、Windows(32/64bit), Linuxでの安定したビルド環境 + autoconf用スクリプト が完成という状態。  
+まだまだ先は遠いですね…  
+  
+#TODO：  
+・画像ダウンロード処理機能  
+・簡易画像ビューア  
+・最近閉じた板、スレッドの記憶機能  
+・再起動機能  
+・スレッド表示ウィンドウのCSSカスタマイズ機能  
+  
+開発メンバー募集：C++とMakefileが書ける方、各環境でビルドしてやんよ(｀・ω・´)って方、アイコン作成できる人など
+興味あればnewserver002@gmail.comまで連絡ください(そう言って連絡がきた試しがない)
+
+## スクリーンショット
+
+### Windowsでの見た目
+![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20121029/20121029010028.jpg?1351440052)
+
+### Linux(GTK2)での見た目（ここではFedora15を使用している）
+![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626234635.png?1340722006)
+
+### Linux(GTK2)での見た目（ここではDebian Xfce4.6を使用している）
+![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120901/20120901005858.png?1346428764)
+
+### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
+![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120627/20120627195740.png?1340794690)
