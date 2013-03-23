@@ -51,8 +51,11 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 
 ## スクリーンショット
 
-### Windowsでの見た目(フォント設定をいじればAAが綺麗に表示されます)
+### Windowsでの見た目１(フォント設定をいじればAAが綺麗に表示されます)
 ![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130318/20130318012459.jpg?1363537552)
+
+### Windowsでの見た目２(画像ビューアを作りました。多分LinuxとMacでも動く)
+![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130324/20130324034110.jpg?1364064102)
 
 ### Linux(GTK2)での見た目（ここではFedora15を使用している）
 ![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626234635.png?1340722006)
