@@ -50,6 +50,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 => できればここの標準に従いたい[スキン標準化プロジェクト](http://dtao.cside.com/stdskin/)  
 ・dat取得時にNULL文字がファイルに追記されてしまう問題を修正  
 ・proxy, ●に対応する  
+（●についてはmatrixsslを使用する[http://www.matrixssl.org/](http://www.matrixssl.org/)）
 ・あぼ～ん、NG処理も作りたい所  
   
 開発メンバー募集：C++とMakefileが書ける方、各環境でビルドしてやんよ(｀・ω・´)って方、アイコン作成できる人など
