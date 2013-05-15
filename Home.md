@@ -28,7 +28,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 * 書き込み処理  
 * 最近閉じた板、スレッドの記憶機能  
 * 再起動機能  
-* 勢い値の取得とソート  
+* 勢い値取得とソート・新着レス数表示・新着スレッドをアイコンで表示  
 * 画像ダウンロード処理機能  
 * 簡易画像ビューア  
 * 板名検索機能  
@@ -68,8 +68,8 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 ### Linux(GTK2)での見た目（ここではFedora15を使用している）
 ![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626234635.png?1340722006)
 
-### Linux(GTK2)での見た目（ここではDebian Xfce4.6を使用している）
-![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120901/20120901005858.png?1346428764)
+### Linux(GTK2?)での見た目（ここではDebian Wheezy Xfce4.8を使用している）
+![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130516/20130516001404.png?1368630834)
 
 ### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
 ![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120627/20120627195740.png?1340794690)
