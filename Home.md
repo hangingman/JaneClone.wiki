@@ -8,6 +8,10 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 ## 配布
 このページからどうぞ  
 [http://hiroyuki-nagata.github.io/](http://hiroyuki-nagata.github.io/)  
+  
+以下のファイルを配布中  
+* Windows 32/64bit向けバイナリ  
+* Debian/Ubuntu 64bit向けバイナリ  
 
 ## 仕様
 * 使用言語：C++　
