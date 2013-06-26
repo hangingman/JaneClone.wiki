@@ -15,7 +15,8 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 
 ## 仕様
 * 使用言語：C++　
-* 依存するライブラリ：wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff 等  
+* 依存するライブラリ：()内はプロジェクトに内包するライブラリ  
+wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp, sqlite3, wxsqlite3, libwxnkf, libwxuui）  
 (※ 依存するライブラリはそれなりに多いですが、autotoolsを使用し簡単にビルドできるよう管理しています)  
 * 動作環境：Windows, Linux, BSD, Macを予定
 
