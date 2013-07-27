@@ -51,7 +51,9 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 # ***開発中***  
 ・現在ようやくGUIのガワがほぼ完成、Windows(32/64bit), Linuxでの安定したビルド環境 + autoconf用スクリプト が完成という状態。  
 まだまだ先は遠いですね…  
-・現在Mac OSXでのビルドは通るが、実行できない状態。求むMacハッカー。  
+<S>・現在Mac OSXでのビルドは通るが、実行できない状態。</S>  
+・現在MacOSX固有のバグを虱潰しに攻略中。。。ISSUEを見てもらえば状況はお分かりになると思います。    
+求むMacハッカー。  
   
 #TODO：  
 ・スレッド表示ウィンドウに画像のサムネイルを表示させる  
