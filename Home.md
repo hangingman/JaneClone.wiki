@@ -40,6 +40,7 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 * 画像ダウンロード処理機能  
 * 簡易画像ビューア  
 * 板名検索機能  
+* スレッドごとのID抽出・赤レス化  
   
 【実装予定・検討機能】
 * JaneStyleにあるメニュー部分のすべてのコマンド
@@ -49,11 +50,9 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
   
 ## 状態
 # ***開発中***  
-・現在ようやくGUIのガワがほぼ完成、Windows(32/64bit), Linuxでの安定したビルド環境 + autoconf用スクリプト が完成という状態。  
-まだまだ先は遠いですね…  
-<S>・現在Mac OSXでのビルドは通るが、実行できない状態。</S>  
-・現在MacOSX固有のバグを虱潰しに攻略中。。。ISSUEを見てもらえば状況はお分かりになると思います。    
-求むMacハッカー。  
+・Windows(32/64bit), Linux(64bit), Mac OSX(64bit)のお試し版が完成。近々バージョンアップしてからバイナリ配布する予定。    
+・結局MacOSXでの問題はすべて自己解決した。多分MacOSX Lionでこのレベルまでwxプログラミングしてる人の数が少ない（悲しい・・・(´・ω:;.:...）  
+・Macハッカー募集していましたが、調査しているうちに私のほうが詳しくなったのでMac + wxWidgetsのことで質問あればメールアドレスにどうぞ  
   
 #TODO：  
 ・スレッド表示ウィンドウに画像のサムネイルを表示させる  
@@ -66,8 +65,7 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ・お気に入り板、スレッドの登録    
   
 開発メンバー募集：C++とMakefileが書ける方、各環境でビルドしてやんよ(｀・ω・´)って方、アイコン作成できる人など
-興味あればnewserver002@gmail.comまで連絡ください  
-特にMac OSX + wxWidetsできる方お待ちしております！Macが一番わからん  
+興味あればnewserver002@gmail.comまで連絡ください    
   
 ## スクリーンショット
 
@@ -84,4 +82,4 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130516/20130516001404.png?1368630834)
 
 ### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
-![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120627/20120627195740.png?1340794690)
+![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130804/20130804172640.png?1375604817)
