@@ -53,12 +53,10 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ・Windows(32/64bit), Linux(64bit), Mac OSX(64bit)のお試し版が完成。近々バージョンアップしてからバイナリ配布する予定。    
 ・結局MacOSXでの問題はすべて自己解決した。多分MacOSX Lionでこのレベルまでwxプログラミングしてる人の数が少ない（悲しい・・・(´・ω:;.:...）  
 ・Macハッカー募集していましたが、調査しているうちに私のほうが詳しくなったのでMac + wxWidgetsのことで質問あればメールアドレスにどうぞ  
+・現在[スキン標準化プロジェクト](http://dtao.cside.com/stdskin/)にしたがってスキン機能を実装中  
   
 #TODO：  
 ・スレッド表示ウィンドウに画像のサムネイルを表示させる  
-・スレッド表示ウィンドウのCSSカスタマイズ機能(背景画像とかtableタグの色とかいじれるように)  
-=> できればここの標準に従いたい[スキン標準化プロジェクト](http://dtao.cside.com/stdskin/)  
-  
 ・proxy, ●に対応する  
 （上記はlibcurl, curlpp, opensslを使用することで解決できそう）  
 ・あぼ～ん、NG処理  
@@ -75,11 +73,33 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ### Windowsでの見た目２(画像ビューアを作りました。多分LinuxとMacでも動く)
 ![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130324/20130324034110.jpg?1364064102)
 
-### Linux(GTK2)での見た目（ここではFedora15を使用している）
-![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20120626/20120626234635.png?1340722006)
+### Linux(GTK3)での見た目（ここではDebian Wheezy GTK3 を使用している）
+![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130816/20130816075641.png?1376607437)
 
-### Linux(GTK2?)での見た目（ここではDebian Wheezy Xfce4.8を使用している）
+### Linux(GTK2)での見た目（ここではDebian Wheezy Xfce4.8を使用している）
 ![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130516/20130516001404.png?1368630834)
 
 ### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
-![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130804/20130804172640.png?1375604817)
+![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130804/20130804172640.png?1375604817)  
+  
+### 先人たち  
+  
+[Monarch](http://monarch.sourceforge.jp/)  
+wxPythonによる2chブラウザ  
+まだwxWidgetsが2.6だった時代のスクリーンショットでしょうか？  
+  
+[Kita](http://kita.sourceforge.jp/)  
+Qtによる2chブラウザ  
+Qtで2chブラウザ作るならこの先人のソースコードを読むべきだと思います  
+なのになぜかそれもせずに散っていく開発者が結構いる模様...  
+  
+[JD](http://jd4linux.sourceforge.jp/)  
+Linux向けネイティブ2chブラウザの重鎮  
+  
+[V2C](http://v2c.s50.xrea.com/)  
+Javaによる2chブラウザ  
+Javaは楽そうで羨ましい（僻み）    
+  
+[JaneStyle](http://janesoft.net/janestyle/)  
+Delphiによる安心と安定の2chブラウザ  
+JaneCloneは積極的にJaneStyleの機能をクローンします  
