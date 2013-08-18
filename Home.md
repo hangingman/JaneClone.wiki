@@ -3,7 +3,24 @@
 ## 概要
 JaneCloneはオープンソースの２ちゃんねる専用ブラウザです。
 wxWidgetsというライブラリを使うことでそれぞれのプラットフォーム固有のユーザーインターフェースを維持しながらWindows,Linux,Macで全く同じ動作をするアプリケーションの開発を実現しています。
-JaneのCloneという名前ですが実際は中身は全く別物です。そもそも使用しているプログラミング言語が違います。（「Clone」というのはJaneの機能をまるごと複製するという試み、そして"C"++で記述されているという意図から来ています。）ちなみにJane系の2ch専用ブラウザはDelphiという言語で書かれており、Windows以外での使用は出来ません。
+JaneのCloneという名前ですが実際は中身は全く別物です。そもそも使用しているプログラミング言語が違います。（「Clone」というのはJaneの機能をまるごと複製するという試み、そして"C"++で記述されているという意図から来ています。）ちなみにJane系の2ch専用ブラウザはDelphiという言語で書かれており、Windows以外での使用は出来ません。  
+  
+## スクリーンショット
+
+### Windowsでの見た目１(フォント設定をいじればAAが綺麗に表示されます)
+![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130318/20130318012459.jpg?1363537552)
+
+### Windowsでの見た目２(画像ビューアを作りました。多分LinuxとMacでも動く)
+![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130324/20130324034110.jpg?1364064102)
+
+### Linux(GTK3)での見た目（ここではDebian Wheezy GTK3 を使用している）
+![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130816/20130816075641.png?1376607437)
+
+### Linux(GTK2)での見た目（ここではDebian Wheezy Xfce4.8を使用している）
+![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130516/20130516001404.png?1368630834)
+
+### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
+![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130804/20130804172640.png?1375604817)  
   
 ## 配布
 このページからどうぞ  
@@ -65,23 +82,6 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
   
 開発メンバー募集：C++とMakefileが書ける方、各環境でビルドしてやんよ(｀・ω・´)って方、アイコン作成できる人など
 興味あればnewserver002@gmail.comまで連絡ください    
-  
-## スクリーンショット
-
-### Windowsでの見た目１(フォント設定をいじればAAが綺麗に表示されます)
-![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130318/20130318012459.jpg?1363537552)
-
-### Windowsでの見た目２(画像ビューアを作りました。多分LinuxとMacでも動く)
-![Windows7での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130324/20130324034110.jpg?1364064102)
-
-### Linux(GTK3)での見た目（ここではDebian Wheezy GTK3 を使用している）
-![Linux(fedora）での見た目)](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130816/20130816075641.png?1376607437)
-
-### Linux(GTK2)での見た目（ここではDebian Wheezy Xfce4.8を使用している）
-![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130516/20130516001404.png?1368630834)
-
-### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
-![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130804/20130804172640.png?1375604817)  
   
 ### 先人たち  
   
