@@ -86,8 +86,12 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ### 先人たち  
   
 [Monarch](http://monarch.sourceforge.jp/)  
-wxPythonによる2chブラウザ  
+Pythonベース(wxPython)の2chブラウザ  
 まだwxWidgetsが2.6だった時代のスクリーンショットでしょうか？  
+  
+[Gikomona](http://gikomona.mitarashidango.com/)  
+C++ベースの2chブラウザ  
+同じくwxWidgetsを使用して2chブラウザの開発をされているようです  
   
 [Kita](http://kita.sourceforge.jp/)  
 Qtによる2chブラウザ  
