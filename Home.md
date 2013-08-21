@@ -89,7 +89,7 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 Pythonベース(wxPython)の2chブラウザ  
 まだwxWidgetsが2.6だった時代のスクリーンショットでしょうか？  
   
-[Gikomona](http://gikomona.mitarashidango.com/)  
+[Gikomona](http://gikomona.sourceforge.jp/)  
 C++ベースの2chブラウザ  
 同じくwxWidgetsを使用して2chブラウザの開発をされているようです  
   
