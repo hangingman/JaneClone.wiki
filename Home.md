@@ -29,7 +29,7 @@ POWERED BY Monazilla
   
 ## 配布
 このページからどうぞ  
-[http://hiroyuki-nagata.github.io/](http://hiroyuki-nagata.github.io/)  
+[http://hiroyuki-nagata.github.com/](http://hiroyuki-nagata.github.com/)  
   
 以下のファイルを配布中  
 * Windows 32/64bit向けバイナリ  
