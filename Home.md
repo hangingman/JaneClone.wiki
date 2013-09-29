@@ -78,6 +78,8 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ・Macハッカー募集していましたが、調査しているうちに私のほうが詳しくなったのでMac + wxWidgetsのことで質問あればメールアドレスにどうぞ  
 ・現在[スキン標準化プロジェクト](http://dtao.cside.com/stdskin/)にしたがってスキン機能を実装中  
 ・マイルストーン https://github.com/Hiroyuki-Nagata/JaneClone/issues/milestones  
+・イシューリスト https://github.com/Hiroyuki-Nagata/JaneClone/issues?state=open  
+イシューリストの中で、自分でもできそうというものがあればお手伝い歓迎
   
 #TODO：  
 ・スレッド表示ウィンドウに画像のサムネイルを表示させる  
