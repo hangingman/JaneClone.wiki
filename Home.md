@@ -34,6 +34,7 @@ POWERED BY Monazilla
 以下のファイルを配布中  
 * Windows 32/64bit向けバイナリ  
 * Debian/Ubuntu 64bit向けバイナリ  
+* Mac OS X 10.7/x86_64向けバイナリ  
 
 ## 仕様
 * 使用言語：C++　
@@ -73,9 +74,6 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
   
 ## 状態
 # ***開発中***  
-・Windows(32/64bit), Linux(64bit), Mac OSX(64bit)のお試し版が完成。近々バージョンアップしてからバイナリ配布する予定。    
-・結局MacOSXでの問題はすべて自己解決した。多分MacOSX Lionでこのレベルまでwxプログラミングしてる人の数が少ない（悲しい・・・(´・ω:;.:...）  
-・Macハッカー募集していましたが、調査しているうちに私のほうが詳しくなったのでMac + wxWidgetsのことで質問あればメールアドレスにどうぞ  
 ・現在[スキン標準化プロジェクト](http://dtao.cside.com/stdskin/)にしたがってスキン機能を実装中  
 ・マイルストーン https://github.com/Hiroyuki-Nagata/JaneClone/issues/milestones  
 ・イシューリスト https://github.com/Hiroyuki-Nagata/JaneClone/issues?state=open  
