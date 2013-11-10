@@ -24,6 +24,9 @@ POWERED BY Monazilla
 ### Linux(GTK2)での見た目（ここではDebian Wheezy Xfce4.8を使用している）
 ![Linux(debian)での見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130516/20130516001404.png?1368630834)
 
+### FreeBSD(GTK2)での見た目
+![FreeBSDでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20131111/20131111003127.png?1384097535)
+  
 ### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
 ![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130804/20130804172640.png?1375604817)  
   
