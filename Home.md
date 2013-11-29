@@ -68,6 +68,7 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 * 簡易画像ビューア  
 * 板名検索機能  
 * スレッドごとのID抽出・赤レス化  
+* お気に入り板、スレッドの登録  
   
 【実装予定・検討機能】
 * JaneStyleにあるメニュー部分のすべてのコマンド
@@ -87,7 +88,6 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ・proxy, ●に対応する  
 （上記はlibcurl, curlpp, opensslを使用することで解決できそう）  
 ・あぼ～ん、NG処理  
-・お気に入り板、スレッドの登録    
   
 開発メンバー募集：C++とMakefileが書ける方、各環境でビルドしてやんよ(｀・ω・´)って方、アイコン作成できる人など
 興味あればnewserver002@gmail.comまで連絡ください    
