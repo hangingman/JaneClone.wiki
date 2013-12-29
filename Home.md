@@ -37,7 +37,8 @@ POWERED BY Monazilla
 以下のファイルを配布中  
 * Windows 32/64bit向けバイナリ  
 * Debian/Ubuntu 64bit向けバイナリ  
-* Mac OS X 10.7/x86_64向けバイナリ  
+* Mac OS X 10.7/x86_64向けバイナリ 
+* FreeBSD等のBSD系OSはソースコードからビルドしてください   
 
 ## 仕様
 * 使用言語：C++　
