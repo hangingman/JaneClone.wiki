@@ -1,3 +1,3 @@
 ### 開発者向け  
 いまいち正確ではないDoxygen  
-[https://github.io/Hiroyuki-Nagata/JaneClone](https://github.io/Hiroyuki-Nagata/JaneClone)
+[http://hiroyuki-nagata.github.io/JaneClone](http://hiroyuki-nagata.github.io/JaneClone)
