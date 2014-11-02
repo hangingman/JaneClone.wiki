@@ -5,10 +5,11 @@ JaneCloneはオープンソースの２ちゃんねる専用ブラウザです�
 wxWidgetsというライブラリを使うことでそれぞれのプラットフォーム固有のユーザーインターフェースを維持しながらWindows,Linux,Macで全く同じ動作をするアプリケーションの開発を実現しています。
 JaneのCloneという名前ですが実際は中身は全く別物です。そもそも使用しているプログラミング言語が違います。（「Clone」というのはJaneの機能をまるごと複製するという試み、そして"C"++で記述されているという意図から来ています。）ちなみにJane系の2ch専用ブラウザはDelphiという言語で書かれており、Windows以外での使用は出来ません。  
   
+* POWERED BY wxWidgets  
 ![http://www.wxwidgets.org/](http://f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201906_120.jpg)  
-POWERED BY wxWidgets  
-![http://www.monazilla.org/](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201357.jpg?1377170059)  
-POWERED BY Monazilla  
+
+* POWERED BY Monazilla  
+![http://www.monazilla.org/](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201357.jpg?1377170059)    
   
 * Travisによるビルド状況( for Linux / OS X(予定) )  
 [![Build Status](https://travis-ci.org/Hiroyuki-Nagata/JaneClone.svg?branch=master)](https://travis-ci.org/Hiroyuki-Nagata/JaneClone)      
