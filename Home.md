@@ -9,7 +9,10 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 POWERED BY wxWidgets  
 ![http://www.monazilla.org/](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201357.jpg?1377170059)  
 POWERED BY Monazilla  
-    
+  
+* Travisによるビルド状況( for Linux / OS X(予定) )  
+[![Build Status](https://travis-ci.org/Hiroyuki-Nagata/JaneClone.svg?branch=master)](https://travis-ci.org/Hiroyuki-Nagata/JaneClone)      
+  
 ## スクリーンショット
 
 ### Windowsでの見た目１(フォント設定をいじればAAが綺麗に表示されます)
