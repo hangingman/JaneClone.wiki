@@ -47,7 +47,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 ## 仕様
 * 使用言語：C++　
 * 依存するライブラリ：()内はプロジェクトに内包するライブラリ  
-wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp, sqlite3, wxsqlite3, babel, libwxuuid）    
+wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp, sqlite3, wxsqlite3, babel, cmdline_twitter）    
 (※ 依存するライブラリはそれなりに多いですが、autotoolsを使用し簡単にビルドできるよう管理しています)  
 * [wxWidgetsを使用したGUIアプリケーションについて](https://github.com/Hiroyuki-Nagata/JaneClone/wiki/wxWidgets%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9FGUI%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
 * 動作環境：Windows, Linux, BSD, Macを予定
@@ -80,6 +80,7 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 * NGID・NGワード設定・P2P通信によるNGID、NGスレッド共有
 * o2onを使ったdatファイルのP2P共有
 * あるいはshingetsuを使ったP2P掲示板への接続  
+* Twitter閲覧・投稿機能  
   
 ## 状態
 # ***開発中***  
@@ -90,8 +91,6 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
   
 #TODO：  
 ・スレッド表示ウィンドウに画像のサムネイルを表示させる  
-・proxy, ●に対応する  
-（上記はlibcurl, curlpp, opensslを使用することで解決できそう）  
 ・あぼ～ん、NG処理  
   
 開発メンバー募集：C++とMakefileが書ける方、各環境でビルドしてやんよ(｀・ω・´)って方、アイコン作成できる人など
