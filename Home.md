@@ -7,7 +7,7 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
   
 ## ダウンロード
 以下のページからどうぞ  
-[http://hiroyuki-nagata.github.io/JaneClone//](http://hiroyuki-nagata.github.io/JaneClone/)  
+[http://hiroyuki-nagata.github.io/JaneClone/](http://hiroyuki-nagata.github.io/JaneClone/)  
   
 以下のファイルを配布中  
 * Windows 32/64bit向けバイナリ  
