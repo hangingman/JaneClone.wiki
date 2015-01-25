@@ -5,6 +5,16 @@ JaneCloneはオープンソースの２ちゃんねる専用ブラウザです�
 wxWidgetsというライブラリを使うことでそれぞれのプラットフォーム固有のユーザーインターフェースを維持しながらWindows,Linux,Macで全く同じ動作をするアプリケーションの開発を実現しています。
 JaneのCloneという名前ですが実際は中身は全く別物です。そもそも使用しているプログラミング言語が違います。（「Clone」というのはJaneの機能をまるごと複製するという試み、そして"C"++で記述されているという意図から来ています。）ちなみにJane系の2ch専用ブラウザはDelphiという言語で書かれており、Windows以外での使用は出来ません。  
   
+## 配布
+このページからどうぞ  
+[http://hiroyuki-nagata.github.com/](http://hiroyuki-nagata.github.com/)  
+  
+以下のファイルを配布中  
+* Windows 32/64bit向けバイナリ  
+* Debian/Ubuntu 64bit向けバイナリ  
+* Mac OS X 10.7/x86_64向けバイナリ 
+* FreeBSD等のBSD系OSはソースコードからビルドしてください     
+  
 * POWERED BY wxWidgets  
 ![http://www.wxwidgets.org/](http://f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201906_120.jpg)  
 
@@ -33,16 +43,6 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
   
 ### Mac(cocoa)での見た目（ここではMac OSX 10.7.2を使用している）
 ![Macでの見た目](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130804/20130804172640.png?1375604817)  
-  
-## 配布
-このページからどうぞ  
-[http://hiroyuki-nagata.github.com/](http://hiroyuki-nagata.github.com/)  
-  
-以下のファイルを配布中  
-* Windows 32/64bit向けバイナリ  
-* Debian/Ubuntu 64bit向けバイナリ  
-* Mac OS X 10.7/x86_64向けバイナリ 
-* FreeBSD等のBSD系OSはソースコードからビルドしてください   
 
 ## 仕様
 * 使用言語：C++　
