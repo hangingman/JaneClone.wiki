@@ -6,9 +6,13 @@ wxWidgetsというライブラリを使うことでそれぞれのプラット�
 JaneのCloneという名前ですが実際は中身は全く別物です。そもそも使用しているプログラミング言語が違います。（「Clone」というのはJaneの機能をまるごと複製するという試み、そして"C"++で記述されているという意図から来ています。）ちなみにJane系の2ch専用ブラウザはDelphiという言語で書かれており、Windows以外での使用は出来ません。  
   
 ## お知らせ
-2015/03/03から、2ch.netでは新しいAPIが使われることになりました。新しいAPIは各開発者が個別にNDA(秘密保持契約)を結ばなければ使用できません。開発方針として、JaneCloneは"オープンソース"であることが大事であると考えています。しかし、NDAを結んでオープンソース的な開発を行うことはできないし、契約内容が不当だと考えたためJaneCloneとしての開発は停止することにしました。今後はXrossBoardという汎用掲示板クライアントの開発を行います。  
-→　https://github.com/Hiroyuki-Nagata/XrossBoard
-  
+
+### 2015/03/03
+- 2ch.netでは新しいAPIが使われることになりました。新しいAPIは各開発者が個別にNDA(秘密保持契約)を結ばなければ使用できません。開発方針として、JaneCloneは"オープンソース"であることが大事であると考えています。しかし、NDAを結んでオープンソース的な開発を行うことはできないし、契約内容が不当だと考えたためJaneCloneとしての開発は停止することにしました。
+
+### 2021/02/19
+- 2chは5chになり、時代も令和になったので少しソースを今風に変えて、仕事で得た知識を投入してみようと思います
+
 ## ダウンロード
 以下のページからどうぞ  
 [http://hiroyuki-nagata.github.io/JaneClone/](http://hiroyuki-nagata.github.io/JaneClone/)  
@@ -22,11 +26,8 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 * POWERED BY wxWidgets  
 ![http://www.wxwidgets.org/](http://f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201906_120.jpg)  
 
-* POWERED BY Monazilla  
-![http://www.monazilla.org/](http://cdn-ak.f.st-hatena.com/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201357.jpg?1377170059)    
-  
 * Travisによるビルド状況( for Linux / OS X(予定) )  
-[![Build Status](https://travis-ci.org/Hiroyuki-Nagata/JaneClone.svg?branch=master)](https://travis-ci.org/Hiroyuki-Nagata/JaneClone)      
+[![Build Status](https://travis-ci.org/hangingman/JaneClone.svg?branch=master)](https://travis-ci.org/hangingman/JaneClone)      
   
 ## スクリーンショット
 
@@ -97,8 +98,8 @@ wxWidgets >= 2.8.12, zlib, libxml2, nasm, libjpeg, libpng, tiff, （curl, curlpp
 ・スレッド表示ウィンドウに画像のサムネイルを表示させる  
 ・あぼ～ん、NG処理  
   
-開発メンバー募集：C++とMakefileが書ける方、各環境でビルドしてやんよ(｀・ω・´)って方、アイコン作成できる人など
-興味あればnewserver002@gmail.comまで連絡ください    
+### 開発メンバー募集
+- 興味あればidiotpanzer@gmail.comまで連絡ください    
   
 ### 先人たち  
   
