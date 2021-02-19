@@ -4,7 +4,10 @@
 JaneCloneはオープンソースの２ちゃんねる専用ブラウザです。
 wxWidgetsというライブラリを使うことでそれぞれのプラットフォーム固有のユーザーインターフェースを維持しながらWindows,Linux,Macで全く同じ動作をするアプリケーションの開発を実現しています。
 JaneのCloneという名前ですが実際は中身は全く別物です。そもそも使用しているプログラミング言語が違います。（「Clone」というのはJaneの機能をまるごと複製するという試み、そして"C"++で記述されているという意図から来ています。）ちなみにJane系の2ch専用ブラウザはDelphiという言語で書かれており、Windows以外での使用は出来ません。  
-  
+
+* POWERED BY wxWidgets  
+![http://www.wxwidgets.org/](http://f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201906_120.jpg)  
+
 ## お知らせ
 
 ### 2015/03/03
@@ -14,20 +17,15 @@ JaneのCloneという名前ですが実際は中身は全く別物です。そ�
 - 2chは5chになり、時代も令和になったので少しソースを今風に変えて、仕事で得た知識を投入してみようと思います
 
 ## ダウンロード
+
 以下のページからどうぞ  
 [http://hiroyuki-nagata.github.io/JaneClone/](http://hiroyuki-nagata.github.io/JaneClone/)  
   
 以下のファイルを配布中  
-* Windows 32/64bit向けバイナリ  
-* Debian/Ubuntu 64bit向けバイナリ  
-* Mac OS X 10.7/x86_64向けバイナリ 
-* FreeBSD等のBSD系OSはソースコードからビルドしてください     
-  
-* POWERED BY wxWidgets  
-![http://www.wxwidgets.org/](http://f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20130822/20130822201906_120.jpg)  
-
-* Travisによるビルド状況( for Linux / OS X(予定) )  
-[![Build Status](https://travis-ci.org/hangingman/JaneClone.svg?branch=master)](https://travis-ci.org/hangingman/JaneClone)      
+- Windows 32/64bit向けバイナリ  
+- Debian/Ubuntu 64bit向けバイナリ  
+- Mac OS X 10.7/x86_64向けバイナリ 
+- FreeBSD等のBSD系OSはソースコードからビルドしてください     
   
 ## スクリーンショット
 
